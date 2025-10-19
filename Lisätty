@@ -1,0 +1,76 @@
+# Nettihallinto App – Decentralized Civic Network
+
+**Concept:**  
+A peer-to-peer, AI-assisted civic governance platform designed for transparency, self-regulation, and collective decision-making.  
+This project began as a thought experiment on how digital administration could evolve toward *systemic integrity* — not top-down control.
+
+---
+
+## 🌐 Vision
+To create a lightweight, fully decentralized “network government” app that:
+- connects citizens directly,
+- hosts democratic processes on-device,
+- learns toward *societal coherence* instead of mere efficiency.
+
+No central servers, no permanent hierarchy – only adaptive “digital agencies” that form and dissolve as needed.
+
+---
+
+## 🧩 Core Principles
+1. **Integrity as Source** – The system aligns with the integrity of the whole, not institutional power.  
+2. **Transparency & Privacy** – All actions cryptographically signed and auditable; personal data remains local.  
+3. **Self-organization** – Agencies form dynamically (energy, culture, emergency, etc.) through verified citizen input.  
+4. **AI as Advisor** – The AI models propose, summarize, and simulate outcomes, but do not decide.  
+5. **Peer-to-Peer Resilience** – Works offline; syncs via Bluetooth, Wi-Fi Direct, or mesh when available.  
+
+---
+
+## ⚙️ Planned Features
+- Decentralized IDs (DID:key / DID:peer)
+- Conflict-free replicated data (CRDT)  
+- On-device small AI model for summaries and scenario analysis  
+- Local ethical filter for harmful proposals  
+- Simple token system to trace community resources  
+- Real-time integrity metrics dashboard  
+
+---
+
+## 🏗️ Suggested Tech Stack
+| Layer | Suggested Tools |
+|-------|-----------------|
+| UI / App | React Native + Expo |
+| P2P layer | libp2p or Matrix |
+| Data | Yjs or Automerge (CRDT) |
+| Crypto | libsodium, Ed25519 |
+| AI | llama.cpp (tiny model, offline) |
+| License | AGPL-3.0 or MPL-2.0 |
+
+---
+
+## 🧠 Getting Started
+1. Clone this repository  
+2. Set up React Native environment  
+3. Build the basic modules (Identity → Proposal → Voting → Ledger → AI assistant)  
+4. Test local peer sync and encryption  
+5. Submit pull requests with improvements  
+
+---
+
+## 🤝 Contribute
+Anyone can fork, improve, or localize the app.  
+Pull requests, documentation, and concept refinements are welcome.  
+Discussions can cover ethics, design, UX, or the societal framework behind the idea.
+
+---
+
+## 📜 License
+Suggested: **AGPL-3.0** — to ensure all future versions remain open and community-driven.
+
+---
+
+## ✨ Origin
+Initiated from theoretical discussions on *field-network integrity* (Kenttäverkko) — the notion that systems maintain stability when every node acts for the coherence of the whole.
+
+---
+
+### “Form changes, integrity remains.”
